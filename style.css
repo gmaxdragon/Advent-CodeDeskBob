@@ -96,10 +96,127 @@ section{
 }
 
 .drawer img{
-    max-width: 100%;
-    height: auto;
+    width: 100%;
+    height: 95px;
+    object-fit: cover;
+    display: block;
 }
 
 aside a{
     overflow-wrap: anywhere;
+}
+
+article,
+figure {
+    margin: 0;
+    padding: 8px;
+    background: #fffdf8;
+    font-size: 0.9rem;
+}
+
+article h2,
+article p {
+    margin: 0 0 6px;
+}
+
+article h2 {
+    font-size: 1.1rem;
+}
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+    text-align: left;
+}
+
+figure img {
+    width: 100%;
+    height: 95px;
+    display: block;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    margin-top: 4px;
+}
+
+.song {
+    margin: 8px 0 0;
+}
+
+.song a {
+    display: inline-block;
+    padding: 4px 6px;
+    background: #fffdf8;
+    color: #362307;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.drawer {
+    position: absolute;
+    z-index: 1;
+    padding: 10px;
+    background-color: #f5e6c4;
+    border: 4px solid #916e07;
+    box-shadow: inset 0 0 16px rgba(0, 0, 0, 0.3);
+    transition: transform 0.4s ease;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+#top-drawer{
+    top: -24px;
+    left: 80px;
+    width: 300px;
+    height: 170px;
+    padding-top: 20px;
+}
+
+#top-drawer:hover {
+    transform: translateY(-120px);
+}
+
+#left-drawer {
+    top: 25px;
+    left: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 20px;
+    padding-right: 22px;
+}
+
+#left-drawer:hover {
+    transform: translateX(-180px);
+}
+
+.drawer:hover {
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 22px;
+    padding-right: 20px;
+}
+
+#right-drawer:hover {
+    transform: translateX(180px);
+}
+
+#bottom-drawer {
+    bottom: -24px;
+    left: 80px;
+    width: 300px;
+    height: 170px;
+    padding-bottom: 20px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(120px);
 }
